@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FixMyPhone</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+
+<nav id="top">
+  <div class="logo">
+    <img src="images/back3.jpg" alt="">
+    <h2>EMMY<span style="color: white;">TECH</span></h2>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#phones">Phones</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" onclick="document.querySelector('.mobile-menu').classList.toggle('open')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu">
+  <a href="#hero" onclick="this.parentElement.classList.remove('open')">Home</a>
+  <a href="#services" onclick="this.parentElement.classList.remove('open')">Services</a>
+  <a href="#phones" onclick="this.parentElement.classList.remove('open')">Phones</a>
+  <a href="#about" onclick="this.parentElement.classList.remove('open')">About</a>
+  <a href="#contact" onclick="this.parentElement.classList.remove('open')">Contact</a>
+</div>
+
+<!-- HERO -->
+ <section id="hero">
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">📍 Lagos, Nigeria</div>
+    <h1>Fast &amp; Reliable<br><span>Phone Repair</span></h1>
+    <p>We fix and sell quality smartphones at affordable prices. Trusted by hundreds of customers in Ibadan.</p>
+    <a class="btn-wa" href="https://wa.me/2347081345223" target="_blank">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Chat on WhatsApp
+    </a>
+  </div>
+</section>
+
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2 class="section-title green">Our Services</h2>
+  <p class="section-sub">Professional phone repairs done fast, with genuine parts and expert hands.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">📱</div>
+      <h3>Screen Repair</h3>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔋</div>
+      <h3>Battery Replacement</h3>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔌</div>
+      <h3>Charging Port Fix</h3>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">💻</div>
+      <h3>Software Fix</h3>
+    </div>
+  </div>
+</section>
+
+<!-- PHONES FOR SALE -->
+<section id="phones">
+  <h2 class="section-title">Phones for Sale</h2>
+  <p class="section-sub">Quality smartphones available at the best prices. Chat us to enquire.</p>
+  <div class="phones-grid">
+    <div class="phone-card">
+      <div class="phone-img">
+        <img src="/images/samsung.jpg" alt="" class="samsung">
+    </div>
+      <div class="phone-body">
+        <h3>Samsung</h3>
+        <p>Various models</p>
+        <a class="btn-wa-sm" href="https://wa.me/2347081345223" target="_blank">Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="phone-card">
+      <div class="phone-img">
+        <div class="phone-img">
+        <img src="/images/infinix.webp" alt="" class="samsung">
+    </div>
+      </div>
+      <div class="phone-body">
+        <h3>Infinix</h3>
+        <p>Various models</p>
+        <a class="btn-wa-sm" href="https://wa.me/2347081345223" target="_blank">Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="phone-card">
+      <div class="phone-img">
+        <div class="phone-img">
+        <img src="/images/huawei.png" alt="" class="samsung">
+    </div>
+      </div>
+      <div class="phone-body">
+        <h3>Huawei</h3>
+        <p>Various models</p>
+        <a class="btn-wa-sm" href="https://wa.me/2347081345223" target="_blank">Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="phone-card">
+      <div class="phone-img">
+        <div class="phone-img">
+        <img src="/images/(0).png" alt="" class="samsung">
+    </div>
+      </div>
+      <div class="phone-body">
+        <h3>Tecno</h3>
+        <p>Various models</p>
+        <a class="btn-wa-sm" href="https://wa.me/2347081345223" target="_blank">Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="phone-card">
+      <div class="phone-img">
+        <div class="phone-img">
+        <img src="/images/iphone.png" alt="" class="samsung">
+    </div>
+      </div>
+      <div class="phone-body">
+        <h3>iPhone</h3>
+        <p>Various models</p>
+        <a class="btn-wa-sm" href="https://wa.me/2347081345223" target="_blank">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+   <p class="more">...and many more</p>
+</section>
+
+<!-- ABOUT / WHY CHOOSE US -->
+<section id="about">
+  <h2 class="section-title green">About Us</h2>
+  <p class="about-text">We are trusted phone repair experts with years of experience helping customers fix and buy quality smartphones in Ibadan.</p>
+  <h3 style="text-align:center;font-family:'Sora',sans-serif;font-size:1.25rem;margin-bottom:1.5rem;">Why Choose Us</h3>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">⚡</div>
+      <h3>Fast Service</h3>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">💰</div>
+      <h3>Affordable Prices</h3>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">✅</div>
+      <h3>Genuine Parts</h3>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🛠️</div>
+      <h3>Expert Technicians</h3>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <h2 class="section-title">Customer Reviews</h2>
+  <p class="section-sub">What our customers say about us.</p>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>"Great service and fast repair! My phone was fixed same day."</p>
+      <div class="reviewer">— Happy Customer 📱</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>"Very reliable and affordable. I highly recommend FixMyPhone in Ibadan."</p>
+      <div class="reviewer">— Satisfied Customer 👍</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="section-title green">Contact Us</h2>
+  <p class="section-sub">Reach out any time — we're happy to help.</p>
+  <div class="contact-box">
+    <h3 style="font-family:'Sora',sans-serif;margin-bottom:1.25rem;">Get In Touch</h3>
+    <div class="contact-item">
+      <span class="contact-icon">📞</span>
+      <a href="tel:+2347081345223">+234 7081345223, 07078709384</a>
+    </div>
+    <div class="contact-item">
+      <span class="contact-icon">✉️</span>
+      <a href="mailto:jimohemmanuel956@gmail.com">jimohemmanuel956@gmail.com</a>
+    </div>
+    <div class="contact-item">
+      <span class="contact-icon">📍</span>
+      <a href="#">No.6 Ori-Apata Estate, Off Ayegun Oleyo Rd, Ibadan Nigeria</a>
+    </div>
+   
+      <a href="https://wa.me/2347078709384"><button class="contact-btn"> Chat On WhatsApp</a></button>
+   
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <ul class="footer-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <p class="footer-copy">© 2026 FixMyPhone. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
